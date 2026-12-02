@@ -7,6 +7,18 @@
         <meta name="author" content="John Byron">
         <meta name="description" content="A catalogue of my creative projects and works.">
         <link href="style.css" rel="stylesheet" type="text/css" media="all">
+
+        <style>
+            .grid-panels{
+                padding: 1rem;
+                display: grid;
+                grid-template-rows: repeat(8, 1fr);
+                grid-template-columns: repeat(4, 1fr);
+                row-gap: 1rem;
+                column-gap: 1rem;
+                min-height: 340px;
+            }       
+        </style>
     </head>
     <body>
         
@@ -38,7 +50,12 @@
       </div>
     </div>
 
-    <div id="updates">
+        <div class="grid-panels">
+            <div class="panel" style="grid-row:1/5;grid-column:1/1"><h2>Hunters</h2></div>
+            <div class="panel" style="grid-row:1/3;grid-column:2/4"><h2>Book of REM</h2></div>
+            <div class="panel" style="grid-row:1/5;grid-column:4/5"><h2>Songs From The Hive; A.K.A. Tekashi: Goat Head</h2></div>
+        </div>
+    <!--<div id="updates">
       <main>
           <h2 style="background-color:var(--accent-color)">The Endless Ocean</h2>
           <p>The Endless Ocean represents the universe in which most of my more personal works take place. Many of my stories take place within a shared universe with its own fractured timeline, not
@@ -66,7 +83,7 @@
             or too obviously playing a role as "the hero."</p>
             <p>With that being said, this story is one of the two main projects featuring my five favorite guys :3 (Nebakin, Zultra, Marx, Matoe, and SU) who are in fact the main characters no matter how my I delude myself.</p>
         </main>
-    </div>
+    </div>-->
 
     <div id="side-nav">
         <nav>
