@@ -144,7 +144,7 @@ a:hover {
    max-height:fit-content;
 }
 
-#sidebar {
+.sidebar {
     /* made the stripe bg with a generator:
     https://stripesgenerator.com/
      */
