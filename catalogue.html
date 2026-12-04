@@ -136,7 +136,7 @@
         panels.forEach(panel => {
             panel.addEventListener("click", (event) => {
                 displayWindow.querySelector("p").innerText = panel.dataset.displayText;
-                panel.style.boxShadow = 0 0 50px 5px var(--panel-color1);
+                panel.style.boxShadow = "0 0 50px 5px var(--panel-color1)";
                 unhighlightElse(panel);
             });
         });
