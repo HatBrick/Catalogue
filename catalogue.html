@@ -51,7 +51,7 @@
       
       <div id="sidebar">
         <h2>Major Triumps</h2>
-        <p>Default Text</p>
+        <p id="display-text">Default Text</p>
       </div>
     </div>
 
@@ -129,12 +129,13 @@
     <footer>© 2026 John Byron</footer>
 
     <script>
-        const panels = document.querySelectorAll('.panel');
+        const panels = document.querySelectorAll(".panel");
+        const displayWindow = document.getElementById("sidebar");
 
         // Loop through each element and attach the click listener
         panels.forEach(panel => {
-            panel.addEventListener('click', (event) => {
-                console.log(panel.dataset.displayText);
+            panel.addEventListener("click", (event) => {
+                displayWindow.querySelector("p").innerText = panel.dataset.displayText;
             });
         });
     </script>
