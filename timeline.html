@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>The Endless Ocean - Timeline</title>
+        <meta name="author" content="John Byron">
+        <meta name="description" content="A catalogue of my creative projects and works.">
+        <link href="style.css" rel="stylesheet" type="text/css" media="all">
+
+        <style>
+          :root {
+            --panel-main: #5BC0BE;
+            --panel-side: #8BBB92;
+            --panel-lore: #ABD2FA;
+            --panel-nonCan: #D99B7F;
+          }
+            body {
+              background-color:black;
+            }
+            .grid-panels {
+                background-color:white;
+                padding: 1rem;
+                display: grid;
+                grid-template-rows: repeat(12, 1fr);
+                grid-template-columns: repeat(6, 1fr);
+                row-gap: 1rem;
+                column-gap: 1rem;
+                min-height: 340px;
+            }
+            .panel {
+                border-radius: 1rem; 
+                overflow: auto;
+                display: flex;
+                text-align: center;
+                justify-content: center;
+                flex-direction: column;
+            }
+            .panel h2 {
+                color:white;
+            }
+        </style>
+    </head>
+    <body>
+        
+    <a href="index.html"><header><h1>Home</h1></header></a>
+
+    <marquee scrollamount="8">
+        <i>Well Done my Good and Faithful Servant</i> now streaming on youtube and bandcamp!
+    </marquee>
+        
+    <div id="content">
+
+    <div style="display:block;width:50%;">
+      <div class="sidebar">
+        <h2>The Endless Ocean</h2>
+        <p>This timeline represents the connected universe that most of my work lives within. I have tried to make it as readable as possible, but series overlap often and stuff isn't exactly super linear.</p>
+        <p>Click on each section to read more about the story! :3</p>
+      </div>
+    </div>
+        <div class="grid-panels">
+          <div class="panel" style="background-color:var(--panel-lore);grid-row:1/8;grid-column:6/6;"><h2>Book of REM (Notes)</h2></div>
+          <div class="panel" style="background-color:var(--panel-side);grid-row:1/1;grid-column:2/2;"><h2>Papermoon</h2></div>
+          <div class="panel" style="background-color:var(--panel-lore);grid-row:2/2;grid-column:1/6;"><h2>Book of REM</h2></div>
+          <div class="panel" style="background-color:var(--panel-main);grid-row:3/3;grid-column:1/1;"><h2>AI640</h2></div>
+          <div class="panel" style="background-color:var(--panel-main);grid-row:4/5;grid-column:2/2;"><h2>Evergreen (First Iteration)</h2></div>
+          <div class="panel" style="background-color:var(--panel-side);grid-row:5/5;grid-column:4/4;"><h2>Kenno</h2></div>
+          <div class="panel" style="background-color:var(--panel-side);grid-row:5/7;grid-column:3/3;"><h2>Dreamcatcher</h2></div>
+          <div class="panel" style="background-color:var(--panel-side);grid-row:6/6;grid-column:2/2;"><h2>Evergreen (Second Iteration)</h2></div>
+          <div class="panel" style="background-color:var(--panel-side);grid-row:7/7;grid-column:1/1;"><h2>Evergreen (Third Iteration)</h2></div>
+          <div class="panel" style="background-color:var(--panel-side);grid-row:7/7;grid-column:4/4;"><h2>The End</h2></div>
+          <div class="panel" style="background-color:var(--panel-main);grid-row:7/8;grid-column:1/1;"><h2>Hunters</h2></div>
+          <div class="panel" style="background-color:var(--panel-side);grid-row:7/7;grid-column:3/3;"><h2>Horrors of the Whitewood</h2></div>
+          <div class="panel" style="background-color:var(--panel-nonCan);grid-row:8/8;grid-column:2/3;"><h2>Jumpspace</h2></div>
+          <div class="panel" style="background-color:var(--panel-main);grid-row:9/9;grid-column:1/1;"><h2>Tekashi; Goat Head</h2></div>
+          <div class="panel" style="background-color:var(--panel-main);grid-row:10/10;grid-column:1/1;"><h2>Songs From The Hive</h2></div>
+
+          <div class="panel" style="background-color:var(--panel-lore);grid-row:1/1;grid-column:5/5;"><h2>REM and The Raven</h2></div>
+          <div class="panel" style="background-color:var(--panel-nonCan);grid-row:3/3;grid-column:5/5;"><h2>Cherryville</h2></div>
+          <div class="panel" style="background-color:var(--panel-nonCan);grid-row:4/4;grid-column:5/5;"><h2>Trukko Vol. 1</h2></div>
+          <div class="panel" style="background-color:var(--panel-nonCan);grid-row:5/5;grid-column:5/5;"><h2>Party Animal</h2></div>
+          <div class="panel" style="background-color:var(--panel-nonCan);grid-row:8/8;grid-column:5/5;"><h2>Calypso</h2></div>
+          <div class="panel" style="background-color:var(--panel-nonCan);grid-row:9/9;grid-column:5/5;"><h2>The Scarecrow</h2></div>
+        </div>
+
+    <div id="side-nav">
+        <nav>
+            <ul>
+            <li><a href="catalogue.html">Gallery</a></li>
+            </ul>
+        </nav>
+    </div>
+        
+    </div>
+        
+    <footer>© 2026 John Byron</footer>
+
+    <script>
+        const panels = document.querySelectorAll(".panel");
+        const displayWindow = document.getElementById("displayWindow");
+
+        // Loop through each element and attach the click listener
+        panels.forEach(panel => {
+            panel.addEventListener("click", (event) => {
+                displayWindow.querySelector("h2").innerText = panel.querySelector("h2").innerText;
+                displayWindow.querySelector("p").innerText = panel.dataset.displayText;
+                panel.style.boxShadow = "0 0 50px 5px var(--panel-color1)";
+                unhighlightElse(panel);
+            });
+        });
+
+        function unhighlightElse(highlight) {
+            panels.forEach(panel => {
+                if(panel.dataset.displayText != highlight.dataset.displayText) {
+                    panel.style.boxShadow = "none";
+                }
+            });
+        }
+    </script>
+    </body>
+</html>
